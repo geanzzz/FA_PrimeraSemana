@@ -1,0 +1,7 @@
+C:\Users\UPN\Desktop\repo\S1\S1\bin\Debug\S1.exe.config
+C:\Users\UPN\Desktop\repo\S1\S1\bin\Debug\S1.exe
+C:\Users\UPN\Desktop\repo\S1\S1\bin\Debug\S1.pdb
+C:\Users\UPN\Desktop\repo\S1\S1\obj\Debug\S1.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\repo\S1\S1\obj\Debug\S1.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\repo\S1\S1\obj\Debug\S1.exe
+C:\Users\UPN\Desktop\repo\S1\S1\obj\Debug\S1.pdb
